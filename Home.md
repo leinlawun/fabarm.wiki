@@ -3,4 +3,4 @@
 [Инструкция для сборки на английском.](../blob/master/MeArm_v1.0_rev_v1.4.pdf)
 ##Инструкция по сборке FabArm V1.0
 ![FabArm](raw/master/docs/img/-069.png)
-<h3><p align="center">Необходимое для сборки:</p></h3>
+<h3 align="center">Необходимое для сборки: </h3> 
