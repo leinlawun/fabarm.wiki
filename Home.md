@@ -15,3 +15,5 @@
 <p align="center"><img height="120" width="50" src="raw/master/docs/img/-004.png" /></p>
 FabArm project is open source, based on the [MeArm project](https://shop.mime.co.uk/pages/instructions )
 <p>[FabArm firmware GitHub]( https://github.com/leinlawun/fabarm_firmware)</p>
+По всем вопросам  мы в telegram: @FabArm Rostov user group 
+ <p align="right">С уважением, команда FabArm.</p> 
