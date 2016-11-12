@@ -13,5 +13,5 @@
   * 4x - M3 x 20
 3. 4x - Прорезиненные ножки
 <p align="center"><img height="120" width="50" src="raw/master/docs/img/-004.png" /></p>
-FabArm project is open source, based on the MeArm project from https://shop.mime.co.uk/pages/instructions 
-FabArm GitHub: https://github.com/leinlawun/fabarm
+FabArm project is open source, based on the [MeArm project](https://shop.mime.co.uk/pages/instructions )
+[FabArm firmware GitHub]( https://github.com/leinlawun/fabarm_firmware)
