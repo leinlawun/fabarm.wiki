@@ -15,4 +15,5 @@
 <p align="center"><img height="120" width="50" src="raw/master/docs/img/-004.png" /></p>
 FabArm project is open source, based on the [MeArm project](https://shop.mime.co.uk/pages/instructions )
 <p>[FabArm firmware GitHub]( https://github.com/leinlawun/fabarm_firmware)</p>
- <p align="right">С уважением, команда FabArm.</p> 
+<p align="right">С уважением, команда FabArm.</p> 
+<p align="center">Прикрепите качалки, как показано ниже, используя небольшие винты из упаковки с креплениями. Оставьте эти крипления пока они не понадобятся вам для сборки MeArm. Будьте осторожны, не измените положение качалки. Теперь они калиброваны.</p>
