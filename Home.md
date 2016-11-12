@@ -23,4 +23,4 @@ FabArm project is open source, based on the [MeArm project](https://shop.mime.co
   <img height="120" width="292" src="raw/master/docs/img/servo.jpg"/>
 </p>
 Комплект из 36 деталей. Материал: фанера либо акрил 2.5мм.
-<p align="center"><img height="120" width="50" src="raw/master/docs/img/-004.png" /></p>
+<p align="center"><img height="120" width="50" src="raw/master/docs/img/-006.png" /></p>
