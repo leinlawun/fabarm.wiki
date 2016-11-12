@@ -12,4 +12,4 @@
   * 7x - M3 x 12
   * 4x - M3 x 20
 3. 4x - Прорезиненные ножки
-<p align="center"><img height="50" width="120" src="raw/master/docs/img/-004.png" /></p>
+<p align="center"><img height="120" width="50" src="raw/master/docs/img/-004.png" /></p>
